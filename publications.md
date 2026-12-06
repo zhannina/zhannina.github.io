@@ -6,7 +6,7 @@ permalink: /publications/
 Check my [Google Scholar profile](https://scholar.google.co.uk/citations?user=VJH22RwAAAAJ&hl=en&oi=ao)
 
 ### 2026
-Y. Chen, A. Tong, P. Perera, C. Shi, P.O. Kristensson, Z. Wang, R. Balan, A. McEwan,<span style="text-decoration:underline;">Z. Sarsenbayeva</span>, A. Withana. [Treellis: Exposing Editable Assembly Structures for Progressive Human-AI Co-Creation of 3D Models](https://dl.acm.org/doi/10.1145/3830398.3830694),  Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (**UIST '26**), Article No.: 93, pp. 1-16. **Best Paper Award**
+Y. Chen, A. Tong, P. Perera, C. Shi, P.O. Kristensson, Z. Wang, R. Balan, A. McEwan, <span style="text-decoration:underline;"> Z. Sarsenbayeva</span>, A. Withana. [Treellis: Exposing Editable Assembly Structures for Progressive Human-AI Co-Creation of 3D Models](https://dl.acm.org/doi/10.1145/3830398.3830694),  Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (**UIST '26**), Article No.: 93, pp. 1-16. **Best Paper Award**
 
 
 T. Li, X. Li, A. Tong, D. Peng, Z. Kuang, C. Luo, J. Kim, E. Velloso, A. Withana, Y. Shen, <span style="text-decoration:underline;">Z. Sarsenbayeva.</span>[EverydayXR: 1st Workshop on Situational, Contextual, and Environmental Constraints in XR](https://sites.google.com/view/everyday-xr/),
