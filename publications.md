@@ -6,12 +6,15 @@ permalink: /publications/
 Check my [Google Scholar profile](https://scholar.google.co.uk/citations?user=VJH22RwAAAAJ&hl=en&oi=ao)
 
 ### 2026
+Y. Chen, A. Tong, P. Perera, C. Shi, P.O. Kristensson, Z. Wang, R. Balan, A. McEwan,<span style="text-decoration:underline;">Z. Sarsenbayeva</span>, A. Withana. [Treellis: Exposing Editable Assembly Structures for Progressive Human-AI Co-Creation of 3D Models](https://dl.acm.org/doi/10.1145/3830398.3830694),  Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (**UIST '26**), Article No.: 93, pp. 1-16. **Best Paper Award**
+
+
 T. Li, X. Li, A. Tong, D. Peng, Z. Kuang, C. Luo, J. Kim, E. Velloso, A. Withana, Y. Shen, <span style="text-decoration:underline;">Z. Sarsenbayeva.</span>[EverydayXR: 1st Workshop on Situational, Contextual, and Environmental Constraints in XR](https://sites.google.com/view/everyday-xr/),
 Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing, **UbiComp'26**, to appear.
 
 S. Jayasiriwardene, H. Zhou, W. Jiang, B. Tag, N. Koemel, M. Ahmadi, J. Goncalves, E. Stamatakis, A. Withana, and <span style="text-decoration:underline;">Z. Sarsenbayeva.</span> [Probing context-sensitive expectations through user-driven personality configuration in conversational AI](https://www.degruyterbrill.com/document/doi/10.1515/icom-2026-0029/html), i-com, 2026. 
 
-Tinghui Li Corresponding Author, Juno Kim, Eduardo Velloso, Anusha Withana,  and <span style="text-decoration:underline;">Z. Sarsenbayeva.</span> [Why Mixed Reality Remains Confined to the Laboratory](), 
+Tinghui Li, Juno Kim, Eduardo Velloso, Anusha Withana,  and <span style="text-decoration:underline;">Z. Sarsenbayeva.</span> [Why Mixed Reality Remains Confined to the Laboratory](), 
 Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing, **UbiComp'26**, to appear.
 
 Z. Kuang, T. Li, W. Jiang, S. Mayer, F. Salim, B. Tag, A. Withana, <span style="text-decoration:underline;">Z. Sarsenbayeva</span>. [Understanding the Effects of Interaction on Emotional Experiences in VR](https://dl.acm.org/doi/full/10.1145/3772318.3790313), **CHI'26**, Article No.:631, pp.1-20.
@@ -31,9 +34,9 @@ S. Jayasiriwardene, B. Tag, A. Withana, <span style="text-decoration:underline;"
 
 T. Li, E. Velloso, A. Withana, <span style="text-decoration:underline;">Z. Sarsenbayeva</span> (2025). [Weight-Induced Consumed Endurance (WICE): A Model to Quantify Shoulder Fatigue with Weighted Objects](https://dl.acm.org/doi/pdf/10.1145/3746059.3747745), **UIST'25**, artcile no.165, pp 1-15.
 
-T. Li, E. Velloso, A. Withana, <span style="text-decoration:underline;">Z. Sarsenbayeva</span> (2025). [Estimating the Effects of Encumbrance and Walking on Mixed Reality Interaction](https://dl.acm.org/doi/full/10.1145/3706598.3713492), **CHI'25**, pp. 1-24.
+T. Li, E. Velloso, A. Withana, <span style="text-decoration:underline;">Z. Sarsenbayeva</span> (2025). [Estimating the Effects of Encumbrance and Walking on Mixed Reality Interaction](https://dl.acm.org/doi/full/10.1145/3706598.3713492), **CHI'25**, pp. 1-24. **Best Paper Award**
 
-H. Zhou, T. Kip, Y. Dong, A. Bianchi, <span style="text-decoration:underline;">Z. Sarsenbayeva</span>, A. Withana (2025). [Juggling Extra Limbs: Identifying Control Strategies for Supernumerary Multi-Arms in Virtual Reality](https://dl.acm.org/doi/full/10.1145/3706598.3713647), **CHI'25**, pp. 1-16. 
+H. Zhou, T. Kip, Y. Dong, A. Bianchi, <span style="text-decoration:underline;">Z. Sarsenbayeva</span>, A. Withana (2025). [Juggling Extra Limbs: Identifying Control Strategies for Supernumerary Multi-Arms in Virtual Reality](https://dl.acm.org/doi/full/10.1145/3706598.3713647), **CHI'25**, pp. 1-16. **Best Paper Award** 
 
 Y. Ma, S. Zhang, D. Yang, <span style="text-decoration:underline;">Z. Sarsenbayeva</span>, J. Knibbe, J. Goncalves (2025).
 [Raising Awareness of Location Information Vulnerabilities in Social Media Photos](https://dl.acm.org/doi/full/10.1145/3706598.3714074), **CHI'25**, pp. 1-14. 
