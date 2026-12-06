@@ -6,8 +6,16 @@ permalink: /publications/
 Check my [Google Scholar profile](https://scholar.google.co.uk/citations?user=VJH22RwAAAAJ&hl=en&oi=ao)
 
 ### 2026
+
 Y. Chen, A. Tong, P. Perera, C. Shi, P.O. Kristensson, Z. Wang, R. Balan, A. McEwan, <span style="text-decoration:underline;"> Z. Sarsenbayeva</span>, A. Withana. [Treellis: Exposing Editable Assembly Structures for Progressive Human-AI Co-Creation of 3D Models](https://dl.acm.org/doi/10.1145/3830398.3830694),  Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (**UIST '26**), Article No.: 93, pp. 1-16. **Best Paper Award**
 
+P. Perera, M. Inami, A. Withana, P. O. Kristensson, M. Sugimoto, <span style="text-decoration:underline;"> Z. Sarsenbayeva</span>, A. Maekawa, Y. Sugiura, and S. Feiner. 2026. [Proxemics of Physical AI: Opportunities and Challenges of Augmenting Intimate, Personal, Social, and Public Spaces](https://doi.org/10.1145/3830397.3842698). In Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (**UIST Adjunct'26**), Article 214, 1–3. 
+
+A. Tong, T. Halloluwa, <span style="text-decoration:underline;">Z. Sarsenbayeva</span>, and A. Withana, 2026. [Negotiating trade-offs in epilepsy self-management wearables: A user-centred perspective](https://www.sciencedirect.com/science/article/pii/S2772501426000436). Human Factors in Healthcare, p.100165.
+
+S. Jayasiriwardene, B. Mountford, M. Ma, N. van Berkel, J. Goncalves, N. Koemel, M. Ahmadi, E. Stamatakis, and Z. Sarsenbayeva. 2026. [Graphing the Everyday: A Neurosymbolic Approach to Eliciting Routines for Just-In-Time Adaptive Interventions](https://dl.acm.org/doi/full/10.1145/3847401.3847428). In Proceedings of the 38th Australasian Conference on Human-Computer Interaction (**OzCHI'26**), pp.440-451.
+
+A. Tong, Z. Sarsenbayeva, and A. Withana. 2026. [Out of Range: Distance, Connectivity, and Invisible Needs in the Everyday Lives of Australians with Epilepsy](https://dl.acm.org/doi/full/10.1145/3847401.3857193). In Proceedings of the 38th Australasian Conference on Human-Computer Interaction (**OzCHI'26**), pp.896–903. 
 
 T. Li, X. Li, A. Tong, D. Peng, Z. Kuang, C. Luo, J. Kim, E. Velloso, A. Withana, Y. Shen, <span style="text-decoration:underline;">Z. Sarsenbayeva.</span>[EverydayXR: 1st Workshop on Situational, Contextual, and Environmental Constraints in XR](https://sites.google.com/view/everyday-xr/),
 Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing, **UbiComp'26**, to appear.
